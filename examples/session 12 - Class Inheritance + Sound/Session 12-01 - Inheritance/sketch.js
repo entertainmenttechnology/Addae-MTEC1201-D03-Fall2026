@@ -46,20 +46,20 @@ class BouncingShape {
     this.x = x;
     this.y = y;
     this.size = size;
-    this.movingLeft = true;
+    this.movingRight = true;
     this.speed = 3;
   }
   move() {
-    if(this.movingLeft) {
+    if(this.movingRight) {
       this.x += this.speed;
       if(this.x > width) {
-        this.movingLeft = false;
+        this.movingRight = false;
       }
     }
     else {
       this.x -= this.speed;
       if(this.x <= 0) {
-        this.movingLeft = true;
+        this.movingRight = true;
       }
     }
   }
